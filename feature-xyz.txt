@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 tally the last update
 Great! Thanks
 Thanks to transfer to main
+=======
+tally the last update
+>>>>>>> 3ab35827808027d5e2738a857d786ebb8e212058
