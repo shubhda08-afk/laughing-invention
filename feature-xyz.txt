@@ -1,6 +1,13 @@
 <<<<<<< HEAD
 tally the last update
 Great! Thanks
+<<<<<<< HEAD
 =======
 tally the last update
 >>>>>>> feature-xyz
+=======
+Thanks to transfer to main
+=======
+tally the last update
+>>>>>>> 3ab35827808027d5e2738a857d786ebb8e212058
+>>>>>>> 7974b4832610db91b8efd24ccd314f32061593ac
