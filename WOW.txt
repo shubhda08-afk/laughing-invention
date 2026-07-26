@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 Wow! What a day!
 update the sheet!
 26/07/26 - The last mistake 
+=======
+Wow! What a day!
+>>>>>>> parent of 627bc22 (Updates file is on the way to send)
